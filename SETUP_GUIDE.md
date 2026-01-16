@@ -170,8 +170,8 @@ docker run -d -p 27017:27017 --name mongodb mongo:latest
 
 ### Step 1: Clone Repository
 ```bash
-git clone https://github.com/yourusername/live-sitter-2.git
-cd live-sitter-2
+git clone https://github.com/anuj18x0/livesitter.git
+cd livesitter
 ```
 
 ### Step 2: Backend Setup
