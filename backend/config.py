@@ -5,7 +5,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 # MongoDB Configuration
-MONGO_URI = os.getenv("MONGO_URI", "mongodb+srv://anuj:Anuj2406@livesitter.r0kx5zz.mongodb.net/?appName=livesitter")
+MONGO_URI = os.getenv("MONGO_URI")
 
 # CORS Origins
 CORS_ORIGINS = ["http://localhost:5173", "http://localhost:3000"]
