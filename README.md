@@ -50,6 +50,13 @@ A professional web application for playing RTSP livestreams with real-time overl
 └─────────────────┘
 ```
 
+## � Documentation
+
+- **[SETUP_GUIDE.md](SETUP_GUIDE.md)** - Complete setup instructions for all platforms
+- **[QUICK_START.md](QUICK_START.md)** - Get running in 5 minutes
+- **[USER_GUIDE.md](USER_GUIDE.md)** - How to use the application
+- **[API_DOCUMENTATION.md](API_DOCUMENTATION.md)** - API endpoints and examples
+
 ## 🚀 Quick Start
 
 ### Prerequisites
@@ -73,6 +80,8 @@ npm run dev
 ```
 
 Visit: http://localhost:5173
+
+**First time?** See [SETUP_GUIDE.md](SETUP_GUIDE.md) for detailed platform-specific instructions.
 
 ## 🐳 Docker Deployment
 
